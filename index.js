@@ -94,10 +94,16 @@ convertBtn.addEventListener('click', function convert(event){
     }else if(inputUnit.value === 'em' && outputUnit.value ==='px'){
         convertFromEmtoPixel()
     
-    } else(
+    } else if ( inputUnit.value === 'rem' && outputUnit.value === 'px'
+
         
+    ){
         convertFromRemtoPx()
-    )
+    }
+
+    else{
+        alert('This is an unsupported convention type.')
+    }
 
     
     
