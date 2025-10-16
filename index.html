@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./dist/output.css">
+    <title>Pixel to r(em) Converter</title>
+
+</head>
+<body class="w-screen h-screen flex flex-col justify-center items-center overflow-x-hidden">
+    <header class="flex flex-col items-center justify-center">
+        <h1 class="text-center text-2xl md:text-4xl font-Poppins font-semibold my-3 md:my-5">
+
+            Pixel converter
+
+        </h1>
+
+        <h2 class="text-center text-base md:text-xl font-Poppins font-extralight   tracking-wider">
+            Convert <span class="text-violet-600 italic font-extrabold text-2xl">Px</span> to <span class="text-2xl text-violet-600 italic font-extrabold">r(em)!</span>
+        </h2>
+
+
+    </header>
+    <main class="w-[95%] md:w-screen h-6/7 bg-[#fafafa] flex flex-col items-center justify-center">
+
+        <form class="container w-full md:w-[40rem] h-[90%] md:h-[37rem] border bg-purple-50 rounded-2xl md:rounded-4xl flex flex-col items-center justify-center space-y-16 md:space-y-16     ">
+            <div class="input-container w-full md:w-[80%] h-[6rem]  flex flex-col justify-start ">
+                <label for="input-measure" class="font-Poppins text-xs text-gray-500 pl-10 ">Enter measurement:</label>
+
+                <div class="input-field-container w-full h-full  flex grow justify-center items-center relative">
+                    <input type="number" id="input-measure" name="input-measure" class="border border-black rounded-lg no-spinner w-[70%] md:w-[70%] h-[50px] font-Poppins text-start text-base md:text-xl px-2">
+
+                    <div class="accent w-20 h-12  flex justify-center items-center relative">
+                         <select name="measure" id="input-unit-of-measure" class="w-full h-[50px] leading-[50px] text-center appearance-none text-lg border-none focus:outline-none focus:ring-0 bg-transparent">
+                        <option value="px" class="text-lg  appearance-none  border-none focus:outline-none focus:ring-0 bg-transparent" >px</option>
+                        <option value="em" class="text-lg appearance-none  border-none focus:outline-none focus:ring-0 bg-transparent">em</option>
+                        <option value="rem" class="text-lg appearance-none  border-none focus:outline-none focus:ring-0 bg-transparent">rem</option>
+                        
+
+                        
+                    </select>
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-4 h-4 pointer-events-none absolute right-2">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="m19.5 8.25-7.5 7.5-7.5-7.5" />
+                         </svg>
+
+                    </div>
+                   
+
+                  
+
+
+                </div>
+
+                
+
+
+
+            </div>
+            <!-- Conversion -->
+
+            <div class="conversion-container w-full md:w-[80%] h-[6rem]  flex flex-col gap-3">
+                <label for="input-measure" class="font-Poppins text-xs text-gray-500 pl-10 md:pl-10">Conversion:</label>
+
+                <div class="input-field-container w-full h-full  flex grow justify-center items-center relative">
+                    <input type="number" id="output-value" name="conversion" class="border border-black rounded-lg no-spinner w-[70%] md:w-[70%] h-[50px] font-Poppins text-start text-base md:text-xl px-2 text-blue-900">
+                    <div class="accent w-20 h-12  flex justify-center items-center relative">
+
+                         <select name="measure" id="output-unit-of-measure" class="w-full h-[50px] leading-[50px] text-center appearance-none text-lg border-none focus:outline-none focus:ring-0 bg-transparent">
+                        <option value="px" class="text-lg  appearance-none  border-none focus:outline-none focus:ring-0 bg-transparent" >px</option>
+                        <option value="em" class="text-lg appearance-none  border-none focus:outline-none focus:ring-0 bg-transparent">em</option>
+                        <option value="rem" class="text-lg appearance-none  border-none focus:outline-none focus:ring-0 bg-transparent">rem</option>
+                        
+
+                        
+                    </select>
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-4 h-4 pointer-events-none absolute right-2">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="m19.5 8.25-7.5 7.5-7.5-7.5" />
+                         </svg>
+
+                         
+                    </div>
+
+
+
+
+                   
+                   
+
+                  
+
+
+                </div>
+
+
+                <div class="button-container w-full md:w-[80%] h-[6rem]  flex flex-row justify-start items-center gap-3 relative">
+
+                    <button type="submit" id="convertBtn" class="w-50 py-3 md:py-5 px-10 bg-violet-400  ml-10 mt-10 rounded-lg font-Poppins text-white cursor-pointer hover:scale-105">
+                    Convert
+                </button>
+
+                <button class=" text-xs md:text-base font-Poppins hover:cursor-pointer hover:underline absolute left-[70%] top-[60%]">
+                            Copy
+                            
+                </button>
+
+
+
+
+                </div>
+
+               
+
+
+
+                
+
+                
+
+
+
+            </div>
+
+
+        </form>
+
+    </main>
+    <footer></footer>
+    <script src="./index.js"></script>
+</body>
+</html>
